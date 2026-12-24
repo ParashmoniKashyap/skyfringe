@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skyfringe"
+version = "1.0.0"
+description = "Synthetic interferometer visibilities from model images and radial profiles"
+readme = "README.md"
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.22",
+  "scipy>=1.8",
+  # Only for speed: skyfringe also runs without it. Raise the limit once Numba
+  # supports newer Python versions.
+  "numba; python_version < '3.15'",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

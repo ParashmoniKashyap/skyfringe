@@ -1,0 +1,7 @@
+skyfringe - licence LGPL-3.0-or-later, see LICENSE
+
+skyfringe uses the standard approach of Fourier transforming a model image and
+interpolating it at the (u, v) points. Its numerical conventions were chosen to match
+GALARIO (Tazzari, Beaujean & Testi 2018, MNRAS 476, 4527,
+https://doi.org/10.1093/mnras/sty409), against which it was validated. It is a separate
+implementation, written with knowledge of the GALARIO source code.
